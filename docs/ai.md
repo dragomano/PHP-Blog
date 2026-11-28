@@ -55,4 +55,5 @@ search:
 | [DeepSeek Harness](https://deepseek.com/en/harness/) | На ютубе хвалят - пробуйте, может и вам зайдёт |
 | [Codex](https://openai.com/ru-RU/codex/) | Нативный клиент для работы с моделями OpenAI (и не только) |
 | [Claude Code](https://claude.com/product/claude-code) | Нативный клиент для работы с моделями Anthropic (и не только) |
-| [Freebuff](https://freebuff.com/?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=settings_earn_link) | Обещают DeepSeek V4.1 Flash бесплатно |
+| [Freebuff](https://freebuff.com/?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=settings_earn_link) | DeepSeek V4.1 Flash бесплатно (но будете смотреть рекламу) |
+| [Qoder](https://qoder.com/download) | 14-дневный триал для новых аккаунтов, возможность попробовать GLM 5.4 |
