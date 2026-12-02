@@ -8,6 +8,7 @@ links:
   - posts/vozmozhnosti-open-server-panel-6/index.md
   - posts/docker-kak-zamena-open-server/index.md
   - posts/laravel-herd/index.md
+  - posts/flock/index.md
 tags:
   - FlyEnv
   - инструменты
