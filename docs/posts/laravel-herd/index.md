@@ -8,6 +8,7 @@ links:
   - posts/vozmozhnosti-open-server-panel-6/index.md
   - posts/docker-kak-zamena-open-server/index.md
   - posts/znakomstvo-s-flyenv/index.md
+  - posts/flock/index.md
 tags:
   - Herd
   - Laravel
@@ -153,7 +154,7 @@ herd ini # Открыть php.ini для редактирования
 - загрузите *.dll файл в директорию `C:\Users\<Имя_пользователя>\.config\herd\bin\php85\ext` (поменяйте на свой путь и свою версию PHP)
 - переименуйте в `php_debugger.dll` и добавьте строчку `zend_extension=php_debugger` в ваш `php.ini`
 
-PHP Debugger поддерживает все те же опции, что и Xdebug, но не поддерживает покрытие кода, трассировку и профилирование. Поэтому он не такой тормозной. Для тестов покрытия можно отдельно установить [расширение `pcov`](https://github.com/OSPanel/php-windows-builder/releases?q=pcov&expanded=true), а затем добавить в `php.ini`:
+PHP Debugger поддерживает все те же опции, что и Xdebug, но не поддерживает покрытие кода, трассировку и профилирование. Поэтому он не такой тормозной. Для тестов покрытия можно отдельно установить [расширение `pcov`](https://pecl.php.net/package/pcov), а затем добавить в `php.ini`:
 
 ```ini
 extension=pcov
