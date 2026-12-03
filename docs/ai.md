@@ -25,7 +25,7 @@ search:
 
 | Ресурс | Особенности |
 | :--- | :--- |
-| [TokenHarbor](https://tokenharbor.ai/) | Есть бесплатный тариф и модели, но ваши данные используются для обучения; за 1-2 бакса можно перейти на тариф повыше, где будет предоставлен Agent Pass |
+| [TokenHarbor](https://tokenharbor.ai/login?invite=TH-E6Z9-GNRT) | Есть бесплатный тариф, но ваши данные используются для обучения; за 1-2 бакса можно перейти на тариф повыше, где будет предоставлен Agent Pass |
 | [Sharrowkin Dev](https://www.sharrowkin.dev/apply?ref=BNHPYJN3) | Русскоязычная IDE с множеством популярных моделей, но пока в разработке и иногда глючит |
 | [Experiential Labs](https://platform.experientiallabs.ai/models) | Бывают бесплатные или скидочные предложения на ограниченный срок, тест новинок и т. д. |
 
@@ -55,5 +55,5 @@ search:
 | [DeepSeek Harness](https://deepseek.com/en/harness/) | На ютубе хвалят - пробуйте, может и вам зайдёт |
 | [Codex](https://openai.com/ru-RU/codex/) | Нативный клиент для работы с моделями OpenAI (и не только) |
 | [Claude Code](https://claude.com/product/claude-code) | Нативный клиент для работы с моделями Anthropic (и не только) |
-| [Freebuff](https://freebuff.com/?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=settings_earn_link) | DeepSeek V4.1 Flash бесплатно (но будете смотреть рекламу) |
+| [Freebuff](https://freebuff.com/?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=settings_earn_link) + [14-дневный безлимит](https://freebuff.com/streak/14?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=streak_link) | DeepSeek V4.1 Flash бесплатно (но будете смотреть рекламу) |
 | [Qoder](https://qoder.com/download) | 14-дневный триал для новых аккаунтов, возможность попробовать GLM 5.4 |
