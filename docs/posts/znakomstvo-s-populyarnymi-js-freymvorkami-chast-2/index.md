@@ -70,7 +70,7 @@ tags:
 
 === ":simple-bun: Bun"
     ```bash
-    bun create vite vue --template vue
+    bun create vite vue-todo --template vue
     ```
 
     Теперь перейдите в созданную папку `vue-todo` и установите [UnoCSS](https://dragomano.github.io/unocss-russian/):

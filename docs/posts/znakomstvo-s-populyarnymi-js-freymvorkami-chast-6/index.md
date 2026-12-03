@@ -68,7 +68,7 @@ tags:
 
 === ":simple-bun: Bun"
     ```bash
-    bun create vite solid --template solid
+    bun create vite solid-todo --template solid
     ```
 
     Теперь перейдите в созданную папку `solid-todo` и установите [UnoCSS](https://dragomano.github.io/unocss-russian/):

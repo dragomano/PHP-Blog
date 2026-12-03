@@ -74,7 +74,7 @@ tags:
 
 === ":simple-bun: Bun"
     ```bash
-    bun create vite react --template react
+    bun create vite react-todo --template react
     ```
 
     Теперь перейдите в созданную папку `react-todo` и установите [UnoCSS](https://dragomano.github.io/unocss-russian/):

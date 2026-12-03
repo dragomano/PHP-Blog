@@ -83,7 +83,7 @@ tags:
 
 === ":simple-bun: Bun"
     ```bash
-    bun create vite alpine --template vanilla
+    bun create vite alpine-todo --template vanilla
     bun add alpinejs
     ```
 

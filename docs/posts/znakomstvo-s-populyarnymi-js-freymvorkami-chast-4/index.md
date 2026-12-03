@@ -68,7 +68,7 @@ tags:
 
 === ":simple-bun: Bun"
     ```bash
-    bun create vite preact --template preact
+    bun create vite preact-todo --template preact
     ```
 
     Теперь перейдите в созданную папку `preact-todo` и установите [UnoCSS](https://dragomano.github.io/unocss-russian/):

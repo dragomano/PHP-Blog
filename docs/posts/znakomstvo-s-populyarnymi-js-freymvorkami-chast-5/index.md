@@ -68,7 +68,7 @@ tags:
 
 === ":simple-bun: Bun"
     ```bash
-    bun create vite svelte --template svelte
+    bun create vite svelte-todo --template svelte
     ```
 
     Теперь перейдите в созданную папку `svelte-todo` и установите [UnoCSS](https://dragomano.github.io/unocss-russian/):
