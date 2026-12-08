@@ -9,6 +9,7 @@ links:
   - posts/znakomstvo-s-flyenv/index.md
   - posts/vozmozhnosti-open-server-panel-6/index.md
   - posts/docker-kak-zamena-open-server/index.md
+  - posts/laraenv/index.md
 tags:
   - Flock
   - Laravel
@@ -413,7 +414,7 @@ Flock добавляет в настройки клиента только св�
 | Git-worktrees | + | - | 2.0 | - | - |
 | FrankenPHP и Octane | + | - | - | - | - |
 | MCP для ИИ-агентов | + | + | + | + | - |
-| Исходный код открыт | + | - | - | - | - |
+| Исходный код открыт | + | - | - | + | - |
 | Русский язык | + | + | [патч][herd-ru] | + | + |
 
 Flock отличается от [Herd](../laravel-herd/index.md) и [FlyEnv](../znakomstvo-s-flyenv/index.md) отсутствием платного тарифа: почта, дампы, Xdebug и всё остальное здесь есть в бесплатной версии.
