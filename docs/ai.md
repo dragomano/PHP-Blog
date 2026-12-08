@@ -28,6 +28,7 @@ search:
 | [TokenHarbor](https://tokenharbor.ai/login?invite=TH-E6Z9-GNRT) | Есть бесплатный тариф, но ваши данные используются для обучения; за 1-2 бакса можно перейти на тариф повыше, где будет предоставлен Agent Pass |
 | [Sharrowkin Dev](https://www.sharrowkin.dev/apply?ref=BNHPYJN3) | Русскоязычная IDE с множеством популярных моделей, но пока в разработке и иногда глючит |
 | [Experiential Labs](https://platform.experientiallabs.ai/models) | Бывают бесплатные или скидочные предложения на ограниченный срок, тест новинок и т. д. |
+| [One AI API Key](https://oneaiapikey.com/console/sign-up?aff=XPOJ) | Стартовый баланс 10$ + несколько бесплатных моделей |
 
 ## 💳 Готовы платить?
 
@@ -36,6 +37,7 @@ search:
 | [River AI](https://river.ai) | Очень медленный расход токенов и стабильный API |
 | [Boloto AI](https://t.me/BolotoAI?start=r_365435344) | Покупка подписок и готовых аккаунтов за рубли |
 | [Лачуга](https://t.me/LachugaSkamera_Bot?start=ref_365435344) | Лавка для своих |
+| [Paragon Store](https://paragon.store/?ref=RPVBNZMPT7) | Скидка 5% на первый полученный заказ |
 | [AnyModel](https://anymodel.org/?ref=3GMYD4E) | Бонус 5М токенов по ссылке при пополнении счета от 100 рублей |
 | [Tooken Club](https://tooken.club/register?ref=TCXYBNS81AD0C) | Регулярные акции, интересная партнёрка |
 | [SimpleClaw](https://simple-claw.ru/login?ref=s493wiPVRv1n) | Удобный доступ через API с оплатой в рублях |
@@ -49,11 +51,10 @@ search:
 | Приложение | Особенности |
 | :--- | :--- |
 | [OpenCode](https://opencode.ai/ru) | Регулярный доступ к интересным моделям бесплатно |
-| [ZCode](https://zcode.z.ai/en) | Периодические акции с раздачей токенов для GLM 5.3 и GLM 5.3 Flash |
-| [MiniMax Code](https://agent.minimax.io/docs/changelog) | Периодические раздачи бесплатных токенов для M3.1 Flash и M3 |
+| [ZCode](https://zcode.z.ai/en) | Периодические акции с раздачей токенов |
+| [MiniMax Code](https://agent.minimax.io/docs/changelog) | Периодические акции с раздачей токенов |
 | [DeepAI Code](https://deepai.org/chat/ai-code) | До 200 кредитов в день на топовые модели |
 | [DeepSeek Harness](https://deepseek.com/en/harness/) | На ютубе хвалят - пробуйте, может и вам зайдёт |
-| [Codex](https://openai.com/ru-RU/codex/) | Нативный клиент для работы с моделями OpenAI (и не только) |
-| [Claude Code](https://claude.com/product/claude-code) | Нативный клиент для работы с моделями Anthropic (и не только) |
-| [Freebuff](https://freebuff.com/?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=settings_earn_link) + [14-дневный безлимит](https://freebuff.com/streak/14?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=streak_link) | DeepSeek V4.1 Flash бесплатно (но будете смотреть рекламу) |
-| [Qoder](https://qoder.com/download) | 14-дневный триал для новых аккаунтов, возможность попробовать GLM 5.4 |
+| [Codex](https://openai.com/ru-RU/codex/) | Нативный клиент для работы с моделями OpenAI |
+| [Freebuff](https://freebuff.com/?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=settings_earn_link) + [21-дневный безлимит](https://freebuff.com/streak/21?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=streak_link) | DeepSeek V4.1 Flash бесплатно (но с рекламой) |
+| [Qoder](https://qoder.com/activities?referral_code=bDVBdSoSMYVsRLpJH8fCTU6tFyRDSHz6) | 14-дневный триал для новых аккаунтов, возможность попробовать GLM 5.4 |
