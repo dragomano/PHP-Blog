@@ -54,7 +54,8 @@ search:
 | [ZCode](https://zcode.z.ai/en) | Периодические акции с раздачей токенов |
 | [MiniMax Code](https://agent.minimax.io/docs/changelog) | Периодические акции с раздачей токенов |
 | [DeepAI Code](https://deepai.org/chat/ai-code) | До 200 кредитов в день на топовые модели |
-| [DeepSeek Harness](https://deepseek.com/en/harness/) | На ютубе хвалят - пробуйте, может и вам зайдёт |
+| [DeepSeek Harness](https://deepseek.com/en/harness/) | Пробуйте, может и вам зайдёт |
 | [Codex](https://openai.com/ru-RU/codex/) | Нативный клиент для работы с моделями OpenAI |
-| [Freebuff](https://freebuff.com/?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=settings_earn_link) + [21-дневный безлимит](https://freebuff.com/streak/21?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=streak_link) | DeepSeek V4.1 Flash бесплатно (но с рекламой) |
+| [Freebuff](https://freebuff.com/?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=settings_earn_link) + [русификация](https://github.com/dragomano/freebuff-russian) + [21-дневный безлимит](https://freebuff.com/streak/21?ref=ref-68b8e52d-dfba-42e3-b2dd-0c730bce4758&via=streak_link) | DeepSeek V4.1 Flash бесплатно (но с рекламой) |
 | [Qoder](https://qoder.com/activities?referral_code=bDVBdSoSMYVsRLpJH8fCTU6tFyRDSHz6) | 14-дневный триал для новых аккаунтов, возможность попробовать GLM 5.4 |
+| [Google Antigravity](https://antigravity.google) + [AntiGravity Features](https://github.com/WiseYaroslav28/antigravity-features-v2) | Удобный интерфейс для работы с моделями Gemini от Google (если сможете запустить) |
